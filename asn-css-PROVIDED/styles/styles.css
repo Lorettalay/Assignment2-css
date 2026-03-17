@@ -179,7 +179,7 @@ article {
     width: 180px;
 }
 
-.profile-pic {
+.wide-column img{
     width: 120px;
 }
 
@@ -220,6 +220,10 @@ article {
 /*** INSERT YOUR WORK BELOW: ***/
 form {
     margin: 45px 0;
+}
+
+form .flex > div{
+    margin-right: 15px;
 }
 
 .timesheet-inputs {
