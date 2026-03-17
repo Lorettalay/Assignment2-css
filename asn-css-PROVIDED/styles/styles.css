@@ -99,12 +99,17 @@ header, footer {
 }
 
 header.flex {
-    justify-content: space-between;
+    display: flex;
     align-items: center;
 }
 
 header {
     line-height: 50px;
+    margin: 0;
+}
+
+header nav {
+    margin-left: auto;
 }
 
 header img {
@@ -194,6 +199,7 @@ article {
 .light-background h2 {
     margin-left: 15px;
     margin-bottom: 15px;
+    margin-top: 0;
 }
 
 /****************** form styling ******************/
